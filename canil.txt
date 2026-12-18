@@ -1,0 +1,11 @@
+
+nome: papa  raça: pepa
+nome: pipa  raça: popa
+nome: pupa  raça: sapa
+nome: sepa  raça: sipa
+nome: sopa  raça: supa
+nome: papa  raça: pepa
+nome: pipa  raça: popa
+nome: pupa  raça: saba
+nome: seba  raça: siba
+nome: sopa  raça: supa
