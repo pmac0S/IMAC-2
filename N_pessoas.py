@@ -20,6 +20,8 @@ else:
             idades.append(idade)
         except ValueError:
             print("Informe apenas números positivos.")
-print(f"Há {quantidade} pessoas cadastradas")
-for i in range(quantidade):
-    print(f"Nome: {nomes[i]} {sobrenomes[i]}: {idades[i]}")
+with open("N_pessoas.txt", "w", encoding="utf-8") as arquivo:
+    arquivo.write(f"Há {quantidade} pessoas cadastradas\n")
+    for i in range(quantidade):
+        arquivo.write(f"Nome: {nomes[i]} {sobrenomes[i]}: {idades[i]}\n")
+arquivo.close()
