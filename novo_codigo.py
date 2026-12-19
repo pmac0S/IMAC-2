@@ -10,9 +10,9 @@ while True:
     else:
         break
 for i in range (quantidade):
-    nome = input(f"Informe o {i+1} nome: ")
+    nome = input(f"Informe o {i+1} nome: ").strip().title().isalpha()
     nomes.append(nome)
-    sobrenome = input(f"Informe o {i+1} sobrenome: ")
+    sobrenome = input(f"Informe o {i+1} sobrenome: ").strip().title().isalpha()
     sobrenomes.append(sobrenome)
     idade = int(input("Informe a idade: "))
     idades.append(idade)

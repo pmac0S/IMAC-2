@@ -1,6 +1,0 @@
-
-nome: toto  raça: mulambo
-nome: tata  raça: mulamba
-nome: tete  raça: mulambe
-nome: tutu  raça: mulumbu
-nome: titi  raça: milimbi
