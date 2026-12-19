@@ -1,4 +1,3 @@
-Há 3 pessoas cadastradas
-Nome: Pedro Miguel: 20
-Nome: Ana Salles: 20
-Nome: Carol Barbalho: 20
+Há 2 pessoas cadastradas
+Nome: Pedro Miguel | Idade: 20
+Nome: Leo Leandro | Idade: 55

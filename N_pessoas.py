@@ -1,27 +1,55 @@
+# Listas de armazenamento
 nomes = []
 sobrenomes = []
 idades = []
 
-try:
-    quantidade = int(input("Informe a quantidade de pessoas: "))
-    if quantidade < 0:
-        raise ValueError
-except ValueError:
-    print("Informe apenas números positivos")
+# Recebimento e validação da quantidade
+while True:
+    try:
+        quantidade = int(input("Informe a quantidade de pessoas: "))
 
-else:
-    for i in range(quantidade):
-        nome = input(f"Informe o {i+1} nome: ").title()
-        nomes.append(nome)
-        sobrenome = input(f"Informe o {i+1} sobrenome: ").title()
-        sobrenomes.append(sobrenome)
+        if quantidade <= 0:
+            raise ValueError
+
+    except ValueError:
+        print("Informe apenas números inteiros positivos.")
+
+    else:
+        break
+
+# Cadastro das pessoas
+for i in range(quantidade):
+
+    print(f"\n--- Pessoa {i+1} ---")
+
+    nome = input("Informe o nome: ").strip().title()
+    sobrenome = input("Informe o sobrenome: ").strip().title()
+
+    # Recebimento e validação da idade
+    while True:
         try:
             idade = int(input("Informe a idade: "))
-            idades.append(idade)
+
+            if idade < 0:
+                raise ValueError
+
         except ValueError:
-            print("Informe apenas números positivos.")
+            print("Informe uma idade inteira não negativa.")
+
+        else:
+            break
+
+    # Armazenamento dos dados validados
+    nomes.append(nome)
+    sobrenomes.append(sobrenome)
+    idades.append(idade)
+
+# Escrita dos dados no arquivo
 with open("N_pessoas.txt", "w", encoding="utf-8") as arquivo:
-    arquivo.write(f"Há {quantidade} pessoas cadastradas\n")
-    for i in range(quantidade):
-        arquivo.write(f"Nome: {nomes[i]} {sobrenomes[i]}: {idades[i]}\n")
-arquivo.close()
+
+    arquivo.write(f"Há {len(nomes)} pessoas cadastradas\n")
+
+    for i in range(len(nomes)):
+        arquivo.write(f"Nome: {nomes[i]} {sobrenomes[i]} | Idade: {idades[i]}\n")
+
+print("\nDados salvos com sucesso!")
